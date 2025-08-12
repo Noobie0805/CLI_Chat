@@ -1,0 +1,43 @@
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ipch
+*.aps
+*.ncb
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compiled source
+*.out
+
+# Backup files
+*~
+
+# VS Code settings
+.vscode/
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Other
+*.vcxproj*
+*.opensdf
+*.tlog
+*.idb
+*.pch
+*.sdf
